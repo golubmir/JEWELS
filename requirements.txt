@@ -1,0 +1,10 @@
+numpy
+scipy
+astropy
+photutils
+matplotlib
+# for the example notebooks:
+joblib
+tqdm
+tqdm-joblib
+jupyterlab

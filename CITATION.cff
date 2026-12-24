@@ -1,0 +1,58 @@
+cff-version: 1.2.0
+message: "If you use JEWELS, please cite the paper below and acknowledge the pipeline (see the README)."
+title: "JEWELS: JWST weak-lensing pipeline for galaxy clusters"
+type: software
+authors:
+  - given-names: Ron
+    family-names: Peled
+  - given-names: Miriam
+    family-names: Golubchik
+version: "2.0"
+date-released: "2026-12-17"
+license: MIT
+repository-code: "https://github.com/golubmir/JEWELS"
+url: "https://github.com/golubmir/JEWELS"
+keywords:
+  - weak gravitational lensing
+  - galaxy clusters
+  - JWST
+  - NIRCam
+preferred-citation:
+  type: article
+  title: "JWST weak-lensing analysis pipeline (JEWELS) and its application to seven galaxy clusters imaged for the PEARLS and UNCOVER surveys"
+  authors:
+    - given-names: Miriam
+      family-names: Golubchik
+    - given-names: Ron
+      family-names: Peled
+    - given-names: Adi
+      family-names: Zitrin
+    - given-names: Rogier A.
+      family-names: Windhorst
+    - given-names: Rafael
+      family-names: Ortiz III
+    - given-names: Anton M.
+      family-names: Koekemoer
+    - given-names: Jose M.
+      family-names: Diego
+    - given-names: Tom J.
+      family-names: Broadhurst
+    - given-names: Lukas J.
+      family-names: Furtak
+    - given-names: Joseph F. V.
+      family-names: Allingham
+    - given-names: Gibson B.
+      family-names: Bowling
+    - given-names: Christopher J.
+      family-names: Conselice
+    - given-names: Norman A.
+      family-names: Grogin
+    - given-names: Richard
+      family-names: Pan
+    - given-names: Massimo
+      family-names: Ricotti
+  journal: "arXiv e-prints"
+  year: 2026
+  month: 12
+  doi: "10.48550/arXiv.2612.39760"
+  url: "https://arxiv.org/abs/2612.39760"
